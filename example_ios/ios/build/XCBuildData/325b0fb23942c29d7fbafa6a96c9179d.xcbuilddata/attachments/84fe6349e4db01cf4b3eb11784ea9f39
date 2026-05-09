@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/Runner-primary.dia",
+    "emit-module-dependencies" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/Runner-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/Runner-primary-emit-module.dia",
+    "pch" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/Runner-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/Runner-primary.swiftdeps"
+  },
+  "/Users/teo/dev/cozmonaut-link/example_ios/ios/Runner/AppDelegate.swift" : {
+    "const-values" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/AppDelegate.swiftconstvalues",
+    "dependencies" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/AppDelegate.d",
+    "diagnostics" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/AppDelegate.dia",
+    "index-unit-output-path" : "/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/AppDelegate.o",
+    "llvm-bc" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/AppDelegate.bc",
+    "object" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/AppDelegate.o",
+    "swift-dependencies" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/AppDelegate.swiftdeps",
+    "swiftmodule" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/AppDelegate~partial.swiftmodule"
+  },
+  "/Users/teo/dev/cozmonaut-link/example_ios/ios/Runner/SceneDelegate.swift" : {
+    "const-values" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/SceneDelegate.swiftconstvalues",
+    "dependencies" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/SceneDelegate.d",
+    "diagnostics" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/SceneDelegate.dia",
+    "index-unit-output-path" : "/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/SceneDelegate.o",
+    "llvm-bc" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/SceneDelegate.bc",
+    "object" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/SceneDelegate.o",
+    "swift-dependencies" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/SceneDelegate.swiftdeps",
+    "swiftmodule" : "/Users/teo/dev/cozmonaut-link/example_ios/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/arm64/SceneDelegate~partial.swiftmodule"
+  }
+}
